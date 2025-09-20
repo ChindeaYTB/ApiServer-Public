@@ -2,6 +2,12 @@
 
 This repository is a sanitized, public demo of a private Spring Boot API project. It mirrors the original architecture and API design (controllers, services, repositories), but replaces all sensitive business logic, secrets, and external integrations with safe mock implementations.
 
+📌 **Note**:  
+The private version of this project powers one of my personal projects — a Minecraft mod available here: [SkyblockCollectionTracker](https://github.com/ChindeaYTB/SkyblockCollectionTracker).  
+This public demo exists purely to showcase the structure and code quality of the backend while keeping all sensitive logic and secrets private.
+
+---
+
 What’s included
 - Same package layout and coding patterns as the private codebase
   - Controllers (endpoints preserved)
